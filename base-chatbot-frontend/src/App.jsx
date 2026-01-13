@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import ChatDetail from "./pages/ChatDetail";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
+import NotFound from "./pages/NotFound";
 import ProtectedRoute from "./components/ProtectedRoute";
 import { useAuthStore } from "./store/auth-store";
 
@@ -43,6 +44,9 @@ function App() {
           </ProtectedRoute>
         }
       />
+
+      {/* 404 Not Found */}
+      <Route path="*" element={<NotFound />} />
     </Routes>
     // </Layout>
   );
